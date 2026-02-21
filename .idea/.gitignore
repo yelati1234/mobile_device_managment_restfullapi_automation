@@ -10,6 +10,9 @@ target/
 workspace.xml
 misc.xml
 
+# Config
+src/test/resources/config.properties
+
 # Mac
 .DS_Store
 

@@ -57,7 +57,7 @@ Feature: Restful API
   @TC06
   Scenario Outline: Verify error is returned for an object that does not exist
     When User send a request to get an object with invalid id from "<TestData>" data
-    Then the response code should be 405
+    Then the response code should be 404
 
     Examples:
       | TestData |
